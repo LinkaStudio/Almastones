@@ -1,0 +1,70 @@
+footer{
+	clear: both;
+	position: relative;
+	bottom: 0;
+	color: #616060;
+	background-color: white;
+	font-size: 20px;
+}
+
+footer a{
+	color: #616060;
+	text-decoration: none;
+	font-size: 20px;
+	margin-right: 10px;
+}
+
+footer a:hover{
+	text-decoration: underline;
+}
+
+footer .contact-bubble{
+	width:56px; 
+	height: 56px;
+	background-size: 56px;
+	float: left;
+	margin: 5px;
+	padding: 0;
+}
+
+/*==========GRID CODE==========*/
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1.8fr 0.2fr;
+  gap: 1px 1px;
+  grid-template-areas: "mentions rs" "mentions rs" "mentions rs" "copyright copyright";
+  padding: 15px;
+  min-height: 200px;
+}
+
+.grid-container-mobile {
+  display: none;
+}
+
+
+
+.mentions { 
+	grid-area: mentions;
+	/*border-left: 2px solid DarkGrey;
+	border-right: 2px solid DarkGrey;*/
+	padding: 5px 7em;
+}
+
+.mentions-warp-left{
+	float: right;
+}
+
+.rs { 
+	grid-area: rs;
+	padding: 5px 7em;
+}
+
+.rs .contact-bubble{
+	margin: 0;
+}
+
+.copyright { 
+	grid-area: copyright;
+	text-align: center;
+}

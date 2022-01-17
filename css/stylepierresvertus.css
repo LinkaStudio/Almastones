@@ -1,0 +1,155 @@
+.pos, .pos form
+{
+	display: -webkit-box;
+	display: -moz-box;
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	width: 100%;
+	margin: auto;
+	padding: 15px;
+}
+
+
+
+.pos input[type=image]{
+	width: 37px;
+	height: 37px;
+	margin-left: 5px;
+}
+
+.pos input{
+	display: inline-block;
+	
+}
+
+.pos input[type=text]{
+	width: 512px;
+	background-color: rgba(255,255,255,0);
+	font-size: 32px;
+	color: #9A9A9A;
+}
+
+/*
+
+.pos input[type=image]{
+	display: inline;
+	width: 45px;
+	height: 45px;
+	margin: 25px;
+}
+
+.pos input[type=text]{
+	display: inline;
+	width: 512px;
+	background-color: rgba(255,255,255,0);
+	font-size: 40px;
+	color: #9A9A9A;
+}
+
+.pos form{
+	width: 50%;
+	margin: auto;
+	display: -webkit-box;
+	display: -moz-box;
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+	flex-wrap: wrap;
+  	align-content: center;
+  	padding:0;
+}
+
+.pos input{
+	max-height: 128px;
+	border-radius: 3px 0 0 3px;
+	margin-right: 10px;
+	border-radius: 5px;
+}*/
+
+
+.pos input::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #9A9A9A;
+  opacity: 1; /* Firefox */
+}
+
+.pos input:-ms-input-placeholder { /* Internet Explorer 10-11 */
+  color: #9A9A9A;
+}
+
+.pos input::-ms-input-placeholder { /* Microsoft Edge */
+  color: #9A9A9A;
+}
+
+.pierre-list{
+	display: -webkit-box;
+	display: -moz-box;
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	width: 100%;
+	margin: auto;
+	z-index: -1;
+	flex-direction: row;
+	align-items: stretch;
+}
+
+.pierre-item{
+	position: relative;
+	width: 450px;
+	height: auto;
+	background-color: rgba(255, 255, 255, 0.65);
+	margin:10px;
+}
+
+.pierre-img{
+	width: 100%;
+	height: auto;
+}
+
+.pierre_picture img{
+	width: 1024px;
+	height: 819px;
+}
+
+/*btn pierre code*/
+
+.product-wrap{
+	display: -webkit-box;
+	display: -moz-box;
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	width: 100%;
+	margin: auto;
+	z-index: -1;
+}
+
+.pierre_description-pp{
+	width: 1280px;
+	line-height: 25px;
+	font-weight: 400;
+	margin: 70px;
+	padding: 5px;
+	line-height: 26px;
+	text-align: justify;
+}
+
+.pierre_description-pp p{
+	font-size: 24px;
+	word-spacing: 12px;
+}
+
+.bracelets{
+	width: 100%;
+	margin-top: 50px;
+	clear: both;
+	padding: 25px;
+	background-color: #d4efe4;
+}

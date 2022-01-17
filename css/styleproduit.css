@@ -1,0 +1,183 @@
+/*
+Colors:
+Violet : #631DD5
+Bleu (claire) : #00B0D5
+Vert : #00C19E
+Jaune claire : #f9f1e0;
+Bleu claire pastel très joli, calmant, j'adore, je m'abonne, j'aime vivre: #d5efeb;
+*/
+
+/*====================
+Image
+====================*/
+#product-pp{
+	margin-top: 50px;
+}
+
+.product_picture-pp{
+	float: left;
+	padding: 15px;
+	clear: both;
+}
+.picture-small{
+	float :left;
+	max-width: 68px;
+}
+.picture-small img{
+	width: 64px;
+	height: 64px;
+	overflow: auto;
+}
+.picture-small a{
+	width: 68px;
+	height: 68px;
+	display: inline-block;
+	transition: transform .2s;
+}
+.picture-small a:hover{
+	-ms-transform: scale(1.25); /* IE 9 */
+  	-webkit-transform: scale(1.25); /* Safari 3-8 */
+  	transform: scale(1.25); 
+}
+
+.img-zoom-container {
+	position: relative;
+	min-width: 512px;
+}
+
+.picture-big{
+	float: right;
+	z-index: 1;
+	position: relative;
+}
+.picture-big-mobile{
+	display: none;
+}
+#ImgToZoom{
+	width: 510px;
+	height: 408px;
+	z-index: 100;
+}
+
+/* LOUPE*/
+.img-zoom-lens {
+  position: absolute;
+  border: 1px solid #d4d4d4;
+  /*set the size of the lens:*/
+  width: 150px;
+  height: 150px;
+}
+
+
+/*IMAGE ZOOM */
+.img-zoom-result {
+	border: 1px solid #d4d4d4;
+	/*set the size of the result div:*/
+	width: 408px;
+	height: 408px;
+	margin-left: 15px;
+	position: absolute;
+	display: none;
+}
+
+
+/*====================
+Description
+====================*/
+.product_description-pp{
+	float: right;
+	width: 65%;
+	padding: 50px;	
+}
+
+.description-text-pp{
+	overflow-wrap: break-word;
+	line-height: 25px;
+	font-size: 22px;
+	font-weight: 400;
+	margin-top: 15px;
+}
+
+.item-price-pp{
+	font-weight: bold;
+	font-size: 26px;
+	color: #631DD5;
+	margin: 20px;
+	float: right;
+}
+
+.product-title-pp{
+	margin-bottom: 25px;
+	overflow-wrap: break-word; 
+}
+
+.item-price-pp{
+	font-weight: bold;
+	font-size: 24px;
+	color: #631DD5;
+	text-align: center;
+	margin: 25px;
+}
+
+.add-to-cart{
+	border: 2px solid #f9f9f9;
+	color: #f9f9f9;
+	padding: 15px;
+	margin: 15px 7px 25px 7px;
+	font-size: 26px;
+	font-weight: 300;
+	text-decoration: none;
+	background-color: rgba(255,255,255,0);
+	cursor: pointer;
+}
+.add-to-cart:hover{
+	background-color: #00C19E;
+}
+
+.theme h4{
+	font-family: 'Roboto Mono', monospace;
+	color: #f9f9f9;
+	margin: 0 !important;
+}
+
+#paypal-options{
+	width: 400px;
+	border: 2px solid #631DD5;
+	padding: 15px;
+	margin: 15px 0;
+	font-size: 20px;
+	text-decoration: none;
+	font-family: 'Roboto Mono', monospace;
+	font-weight: 500;
+	background-color: rgba(0,0,0,0);
+}
+
+#paypal-numud{
+	width: 260px;
+	border: 2px solid #631DD5;
+	padding: 15px;
+	margin: 15px 0;
+	font-size: 22px;
+	text-decoration: none;
+	font-family: 'Roboto Mono', monospace;
+	font-weight: 500;
+	background-color: rgba(0,0,0,0)
+}
+
+#paypal-options:hover{
+	background-color: #00C19E;
+}
+
+#paypal-numud:hover{
+	background-color: #00C19E;
+}
+
+#buy{
+	float: right;
+	padding: 45px;
+}
+
+#add-to-cart{
+	width: 290px;
+	height: 65px;
+}

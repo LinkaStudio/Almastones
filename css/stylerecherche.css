@@ -1,0 +1,45 @@
+.pagination-list{
+	width: 100%;
+	display: -webkit-box;
+	display: -moz-box;
+	display: -ms-flexbox;
+	display: -webkit-flex;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.pagination-list li{
+	list-style: none;
+}
+
+.nav-pagination{
+	overflow: hidden;
+  	background-color: #ffffff;
+  	font-family: 'Roboto', sans-serif;
+	background-color: rgba(255, 255, 255, 0.65);
+	margin-top: 35px;
+}
+
+/* Links inside the navbar */
+.nav-pagination a {
+	color: #616060;
+  	float: left;
+  	display: block;
+  	font-size: 20px;
+  	text-align: center;
+  	padding: 32px 15px;
+  	text-decoration: none;
+}
+
+.active{
+	background-color:#bbbbbb;
+}
+
+.main{
+	overflow:visible;
+}
+
+.product-list{
+	flex-wrap: wrap!important;
+}

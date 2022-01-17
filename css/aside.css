@@ -1,0 +1,74 @@
+aside{
+  float: left;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 96px; 
+  max-width: 256px;
+  background-color: #d4efe4;
+  border: 1px solid white;
+  border-left: none;
+  padding: 15px;
+  margin: 0;
+  margin-bottom: 100px;
+  overflow-y: scroll;
+  max-height: 750px;
+  height: auto;
+}
+
+/* Style the sidenav links and the dropdown button */
+.sidenav a, .dropdown-btn {
+  padding: 6px 8px 6px 16px;
+  background: none;
+  font-size: 20px;
+  text-decoration: none;
+  color: black;
+  display: block;
+  border-bottom: 1px dotted gray;
+  width:100%;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+
+/* On mouse-over */
+.sidenav a:hover, .dropdown-btn:hover {
+  color: darkgrey;
+}
+
+/* Dropdown container (hidden by default). Optional: add a lighter background color and some left padding to change the design of the dropdown content */
+.dropdown-container {
+  display: none;
+  padding-left: 8px;
+}
+
+.dropdown-container a{
+	text-indent: 15px;
+  	font-size: 18px;
+}
+
+/* Optional: Style the caret down icon */
+.fa-caret-down {
+  float: right;
+  padding-right: 8px;
+}
+
+/* width */
+aside::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+aside::-webkit-scrollbar-track {
+  background: #ffffff00;
+}
+
+/* Handle */
+aside::-webkit-scrollbar-thumb {
+  background:#631dd542;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+aside::-webkit-scrollbar-thumb:hover {
+  background: #631DD5;
+}

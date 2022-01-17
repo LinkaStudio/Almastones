@@ -1,0 +1,96 @@
+body{
+		padding: 5px;
+}
+
+.deconnect{
+	border: 2px solid #631DD5;
+	padding: 15px;
+	font-size: 20px;
+	text-decoration: none;
+	float: right;
+}
+
+.deconnect:hover{
+	background-color: #00C19E;
+}
+
+nav {
+  	overflow: hidden;
+  	background-color: #ffffff;
+  	font-family: 'Roboto', sans-serif;
+  	z-index: 100;
+	width: 100%;
+	margin-top: 25px;
+	margin-bottom: 50px;
+}
+
+/* Links inside the navbar */
+nav a {
+  	float: left;
+  	display: block;
+  	font-size: 16px;
+  	color: white;
+  	text-align: center;
+  	padding: 15px 15px;
+  	text-decoration: none;
+  	color: #898989;
+}
+
+nav a:hover {
+  	background-color: #e0e0e0;
+}
+
+.global-analytics{
+	padding: 15px;
+}
+
+#analytics{
+	width: 45%;
+	height: 512px;
+	overflow: auto;
+	float: left;
+	border: 1px solid black;
+}
+
+#produit-liste{
+	width: 45%;
+	height: 512px;
+	overflow: auto;
+	float: right;
+	border: 1px solid black;
+}
+
+table, th, td {
+	border: 2px solid black;
+	border-collapse: collapse;
+	text-align: center;
+}
+
+#produit-liste tr{
+	max-height: 96px;
+	height: 96px;
+	overflow: auto,;
+}
+
+.table-description{
+	overflow: auto;
+}
+
+.global-commandes div{
+	width: 100%;
+	margin: 10px 0 10px 0;
+}
+
+.global-commandes table {
+	width: 100%;
+	position: relative; 
+	top: 0; 
+	bottom: 0; 
+	left: 0; 
+	right: 0;
+}
+
+.global-commandes th{
+	min-height: 32px;
+	height: 32px;
+}
